@@ -96,7 +96,7 @@ const day5Routine: DailyRoutine = {
 const routines = [
   { name: 'Day 1 – Upper A', routine: day1Routine },
   { name: 'Day 2 – Lower A', routine: day2Routine },
-  { name: 'Day 3 – Rest / Cardio', routine: day3Routine },
+  { name: 'Day 3 – Cardio', routine: day3Routine },
   { name: 'Day 4 – Upper B', routine: day4Routine },
   { name: 'Day 5 – Lower B', routine: day5Routine },
 ];
